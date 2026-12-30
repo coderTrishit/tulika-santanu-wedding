@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tulika &amp; Santanu | Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Background Instrumental Music -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="./ReelAudio-27934.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Floating Play / Mute Button -->
+  <button
+    id="musicToggle"
+    class="music-btn"
+    type="button"
+    aria-label="Play background music"
+    title="Play / Mute Music"
+  >
+    <span class="music-icon" id="musicIcon">🔇</span>
+  </button>
+
+  <!-- Hero Section -->
+  <header class="hero" id="home">
+    <div class="petals-container" id="petalsContainer" aria-hidden="true"></div>
+    <div class="hero-frame" aria-hidden="true">
+      <span class="corner corner-tl">✦</span>
+      <span class="corner corner-tr">✦</span>
+      <span class="corner corner-bl">✦</span>
+      <span class="corner corner-br">✦</span>
+    </div>
+
+    <div class="hero-content">
+      <p class="subtitle animate-rise delay-1">॥ শুভ বিবাহ ॥</p>
+      <p class="invite-line animate-rise delay-2">
+        Together with our families, we joyfully invite you to celebrate the wedding of
+      </p>
+      <h1 class="couple-names animate-rise delay-3">
+        <span class="shimmer-text">Tulika Saha</span>
+        <span class="ampersand">&amp;</span>
+        <span class="shimmer-text">Santanu Saha</span>
+      </h1>
+      <div class="divider animate-rise delay-4">
+        <span></span>
+        <span class="motif pulse">❀</span>
+        <span></span>
+      </div>
+      <p class="wedding-date animate-rise delay-4">9th March</p>
+      <p class="venue-short animate-rise delay-5">Rani Anusthan Bhawan</p>
+      <a href="#details" class="btn-primary animate-rise delay-5">View Details</a>
+    </div>
+  </header>
+
+  <!-- Countdown Section -->
+  <section class="section countdown-section">
+    <div class="container reveal">
+      <p class="eyebrow">Save The Date</p>
+      <h2 class="section-title">Counting Down to the Big Day</h2>
+      <div class="ornament-line"><span></span><em>❖</em><span></span></div>
+      <div class="countdown" id="countdown">
+        <div class="time-box">
+          <span id="days">00</span>
+          <small>Days</small>
+        </div>
+        <div class="time-box">
+          <span id="hours">00</span>
+          <small>Hours</small>
+        </div>
+        <div class="time-box">
+          <span id="minutes">00</span>
+          <small>Minutes</small>
+        </div>
+        <div class="time-box">
+          <span id="seconds">00</span>
+          <small>Seconds</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Couple & Blessing Message -->
+  <section class="section blessing-section">
+    <div class="container narrow reveal">
+      <p class="eyebrow">With Warm Regards</p>
+      <h2 class="section-title">Two Hearts, One Journey</h2>
+      <div class="ornament-line"><span></span><em>❀</em><span></span></div>
+      <div class="blessing-card">
+        <p class="blessing-text">
+          Your presence and warm blessings mean the world to our family. Please join us as
+          <strong>Tulika</strong> and <strong>Santanu</strong> begin their new chapter together,
+          surrounded by love, laughter, and cherished traditions.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Event Details Section -->
+  <section class="section details-section" id="details">
+    <div class="container">
+      <div class="reveal">
+        <p class="eyebrow">Celebration</p>
+        <h2 class="section-title">Wedding Details</h2>
+        <div class="ornament-line"><span></span><em>❖</em><span></span></div>
+      </div>
+
+      <div class="cards-grid">
+        <div class="detail-card reveal">
+          <div class="card-icon float-icon">📅</div>
+          <h3>Date</h3>
+          <p class="card-main">9th March</p>
+          <p class="card-sub">Save the date and celebrate with us!</p>
+        </div>
+
+        <div class="detail-card reveal">
+          <div class="card-icon float-icon">🏛️</div>
+          <h3>Venue</h3>
+          <p class="card-main">Rani Anusthan Bhawan</p>
+          <p class="card-sub">We look forward to welcoming you warmly.</p>
+        </div>
+
+        <div class="detail-card reveal">
+          <div class="card-icon float-icon">📍</div>
+          <h3>Location</h3>
+          <p class="card-main">Get Directions</p>
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Rani+Anusthan+Bhawan"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-outline"
+          >
+            Open in Google Maps
+          </a>
+        </div>
+      </div>
+
+     
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-ornament">✦ ❀ ✦</div>
+    <p class="footer-names">Tulika &amp; Santanu</p>
+    <p>9th March &bull; Rani Anusthan Bhawan</p>
+    <p class="footer-note">With love and warm regards from both families</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
